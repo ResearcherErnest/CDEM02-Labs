@@ -1,0 +1,4 @@
+transaction_id,customer_id,event_time,event_type,status
+9001,101,2024-01-15T08:00:00Z,payment,success
+9002,102,2024-01-16T10:15:00Z,refund,pending
+9003,103,2024-01-17T18:30:00Z,payment,success

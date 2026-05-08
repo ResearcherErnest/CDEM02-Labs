@@ -1,0 +1,4 @@
+customer_id,name,email,phone,address,signup_date
+101,Ada Mensah,ada@example.com,555-0101,12 Lake Road,2024-01-01
+102,Kofi Boateng,kofi@example.com,555-0102,45 Market Street,2024-01-03
+103,Amina Diallo,amina@example.com,555-0103,78 Ridge Avenue,2024-01-05
